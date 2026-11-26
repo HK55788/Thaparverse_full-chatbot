@@ -1,0 +1,44 @@
+[
+  {
+    "id": "academic-block",
+    "name": "Academic Block",
+    "type": "Department",
+    "description": "Home to the Computer Science and Electronics departments. Houses lecture halls, faculty offices, and three research labs: AI & Data Science Lab, Embedded Systems Lab, and Networks Lab.",
+    "extra": { "labs": ["AI & Data Science Lab", "Embedded Systems Lab", "Networks Lab"] }
+  },
+  {
+    "id": "hostel-c",
+    "name": "Hostel C",
+    "type": "Hostel",
+    "description": "Boys' hostel, 4 floors, 220 rooms. Closest hostel to the main food court and sports ground.",
+    "extra": {}
+  },
+  {
+    "id": "food-court",
+    "name": "Food Court",
+    "type": "Shop",
+    "description": "Ground-floor food court with 5 stalls: a maggi and noodles counter, South Indian tiffin stall, and a juice and shakes counter. Popular for quick bites between classes.",
+    "extra": { "menu": ["Maggi & noodles counter", "South Indian tiffin", "Juice & shakes"] }
+  },
+  {
+    "id": "sports-ground",
+    "name": "Sports Ground",
+    "type": "Ground",
+    "description": "Main sports ground with a running track, football field, and cricket nets. Hosts Saturnalia's outdoor events.",
+    "extra": {}
+  },
+  {
+    "id": "saturnalia-2026",
+    "name": "Saturnalia",
+    "type": "Event",
+    "description": "Thapar's annual cultural fest, held over 3 days in the sports ground and main lawns, featuring live music, dance competitions, and pro-nights with major artists.",
+    "extra": { "date": "TBD", "location": "Sports Ground + Main Lawns" }
+  },
+  {
+    "id": "food-fest-2026",
+    "name": "Thapar Food Fest",
+    "type": "Event",
+    "description": "Annual food festival with stalls from local vendors and student societies, held near the food court and central plaza.",
+    "extra": { "date": "TBD", "location": "Food Court + Central Plaza" }
+  }
+]

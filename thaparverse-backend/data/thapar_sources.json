@@ -1,0 +1,35 @@
+{
+  "_comment": "Official thapar.edu pages and PDF URLs for scripts/collect_thapar_docs.py. Add any notice, regulation, hostel, fee, calendar, or syllabus URL from thapar.edu below, then run: python scripts/collect_thapar_docs.py --ingest",
+  "sources": [
+    {
+      "url": "https://www.thapar.edu/students",
+      "department": "Student Affairs",
+      "doc_type": "notice",
+      "follow_pdfs": true
+    },
+    {
+      "url": "https://www.thapar.edu/academics",
+      "department": "Dean of Academic Affairs",
+      "doc_type": "regulation",
+      "follow_pdfs": true
+    },
+    {
+      "url": "https://www.thapar.edu/admissions",
+      "department": "Admissions",
+      "doc_type": "policy",
+      "follow_pdfs": true
+    },
+    {
+      "url": "https://www.thapar.edu/placements",
+      "department": "CILP",
+      "doc_type": "policy",
+      "follow_pdfs": true
+    },
+    {
+      "url": "https://cl.thapar.edu/",
+      "department": "Central Library",
+      "doc_type": "policy",
+      "follow_pdfs": true
+    }
+  ]
+}

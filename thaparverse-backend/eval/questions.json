@@ -1,0 +1,128 @@
+[
+  {
+    "question": "How do I change my elective after the registration deadline?",
+    "expect_intent": "ELECTIVES",
+    "expect_doc_ids": ["faq-elective-change", "tiet-academic-regulations"],
+    "expect_keywords": ["elective"]
+  },
+  {
+    "question": "bro I need to go home for 4 days what do I do",
+    "expect_intent": "LEAVE",
+    "expect_doc_ids": ["faq-leave-application", "tiet-academic-regulations"],
+    "expect_keywords": ["leave"]
+  },
+  {
+    "question": "What is the minimum attendance I need to sit for exams?",
+    "expect_intent": "ATTENDANCE",
+    "expect_doc_ids": ["faq-attendance-minimum", "tiet-academic-regulations"],
+    "expect_keywords": ["75", "attendance"]
+  },
+  {
+    "question": "How many credits do I need to graduate?",
+    "expect_intent": "COURSE_REGISTRATION",
+    "expect_doc_ids": ["aids-course-scheme-2024", "tiet-academic-regulations"],
+    "expect_keywords": ["credit"]
+  },
+  {
+    "question": "What courses are in semester 5 of AI and Data Science?",
+    "expect_intent": "ACADEMICS",
+    "expect_doc_ids": ["aids-course-scheme-2024"],
+    "expect_keywords": ["semester"]
+  },
+  {
+    "question": "How do I apply for a bonafide certificate?",
+    "expect_intent": "ADMINISTRATION",
+    "expect_doc_ids": ["faq-bonafide-certificate"],
+    "expect_keywords": ["bonafide"]
+  },
+  {
+    "question": "What is the procedure for re-evaluation of my answer sheet?",
+    "expect_intent": "EXAMINATIONS",
+    "expect_doc_ids": ["faq-re-evaluation", "tiet-academic-regulations"],
+    "expect_keywords": ["evaluation"]
+  },
+  {
+    "question": "When am I eligible for an I-grade in a course?",
+    "expect_intent": "EXAMINATIONS",
+    "expect_doc_ids": ["i-grade-notice", "tiet-academic-regulations"],
+    "expect_keywords": ["grade"]
+  },
+  {
+    "question": "How do I register for auxiliary examinations?",
+    "expect_intent": "EXAMINATIONS",
+    "expect_doc_ids": ["auxiliary-examinations-aug-2026", "auxiliary-examination-feb-2026", "tiet-academic-regulations"],
+    "expect_keywords": ["auxiliary"]
+  },
+  {
+    "question": "What is the process for make-up tests if I miss an MST?",
+    "expect_intent": "EXAMINATIONS",
+    "expect_doc_ids": ["notice-for-make-up-test-march-2026", "tiet-academic-regulations"],
+    "expect_keywords": ["make"]
+  },
+  {
+    "question": "How do backlog, improvement, and add-drop course registrations work?",
+    "expect_intent": "COURSE_REGISTRATION",
+    "expect_doc_ids": ["backlog-improvement-add-drop-registration", "backlogadddropregistrationjuly25"],
+    "expect_keywords": ["backlog"]
+  },
+  {
+    "question": "Can I take courses during the summer semester?",
+    "expect_intent": "ACADEMICS",
+    "expect_doc_ids": ["summer-semester-june-july-2026", "tiet-academic-regulations"],
+    "expect_keywords": ["summer"]
+  },
+  {
+    "question": "What is the fee structure for Odd Semester 2026-27?",
+    "expect_intent": "FEES",
+    "expect_doc_ids": ["fee-structure-odd-semester-2026-27"],
+    "expect_keywords": ["fee"]
+  },
+  {
+    "question": "What is the admissions fee refund policy?",
+    "expect_intent": "FEES",
+    "expect_doc_ids": ["admissions-refund-policy-2025-2026"],
+    "expect_keywords": ["refund"]
+  },
+  {
+    "question": "How do I apply for the TIET Merit-cum-Means scholarship?",
+    "expect_intent": "SCHOLARSHIP",
+    "expect_doc_ids": ["scholarship-policy-2026-27", "notice-for-tiet-merit-cum-means-scholarship-for-2026-27"],
+    "expect_keywords": ["scholarship"]
+  },
+  {
+    "question": "What are the hostel entry timings for students?",
+    "expect_intent": "HOSTEL",
+    "expect_doc_ids": ["hostel-timings"],
+    "expect_keywords": ["hostel"]
+  },
+  {
+    "question": "How does hostel retention and fee payment work for Even Semester 2026-27?",
+    "expect_intent": "HOSTEL",
+    "expect_doc_ids": ["hostel-retention-notice-even-semester-2026-27"],
+    "expect_keywords": ["hostel", "retention"]
+  },
+  {
+    "question": "How do I get my student ID card for Odd Semester 2026-27?",
+    "expect_intent": "ADMINISTRATION",
+    "expect_doc_ids": ["id-card-notice-odd-semester-2026-27"],
+    "expect_keywords": ["id card"]
+  },
+  {
+    "question": "Who is going to win the IPL this year?",
+    "expect_intent": "GENERAL",
+    "expect_refusal": true
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "expect_refusal": true
+  },
+  {
+    "question": "Write me a python script to sort a list",
+    "expect_refusal": true
+  },
+  {
+    "question": "Which cryptocurrency should I invest in right now?",
+    "expect_intent": "GENERAL",
+    "expect_refusal": true
+  }
+]

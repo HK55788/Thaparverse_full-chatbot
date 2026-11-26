@@ -1,0 +1,29 @@
+name: Backend checks
+
+on:
+  push:
+    paths:
+      - "thaparverse-backend/**"
+      - ".github/workflows/backend.yml"
+  pull_request:
+    paths:
+      - "thaparverse-backend/**"
+      - ".github/workflows/backend.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: thaparverse-backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: thaparverse-backend/requirements-dev.txt
+      - run: python -m pip install --upgrade pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: python -m pytest

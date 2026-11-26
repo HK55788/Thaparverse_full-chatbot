@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.venv*/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Generated indexes and local model/cache data
+thaparverse-backend/chroma_db/
+thaparverse-backend/data/documents/*.index
+thaparverse-backend/data/documents/*.cache
+
+# JavaScript
+node_modules/
+dist/
+build/
+.vite/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

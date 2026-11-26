@@ -1,0 +1,18 @@
+{
+  "_comment": "Escalation directory. When retrieval finds nothing, the bot uses this to tell the student WHO to ask. Fill in the real offices and emails from your college directory before demoing - every field below is a placeholder.",
+  "ELECTIVES":            { "office": "CSED HEAD OFFICE", "location": "CSED", "email": "neeraj.kumar@thapar.edu" },
+  "COURSE_REGISTRATION":  { "office": "Academic Section", "location": "Admin office", "email": "skguleria@thapar.edu" },
+  "EXAMINATIONS":         { "office": "Examination Section", "location": "Admin office", "email": "coe@thapar.edu" },
+  "ATTENDANCE":           { "office": "Faculty Advisor / Academic Section", "location": "your Faculty's office", "email": "given at webkiosk" },
+  "LEAVE":                { "office": "Dean of Academic Affairs Office", "location": "DOAA office", "email": "doaaoffice@thapar.edu" },
+  "FEES":                 { "office": "Accounts Section", "location": "Admin office", "email": "rachnawadhwa@thapar.edu" },
+  "HOSTEL":               { "office": "Chief Warden Office", "location": "In that respective hostel", "email": "TODO" },
+  "SCHOLARSHIP":          { "office": "Dean of Academic Affairs", "location": "DOAA office", "email": "doaaoffice@thapar.edu" },
+  "ADMINISTRATION":       { "office": "Academic Section (Front Desk)", "location": "Admin office", "email": "dr_a@thapar.edu" },
+  "ACADEMICS":            { "office": "Dean of Academic Affairs Office", "location": "DOAA office", "email": "doaaoffice@thapar.edu" },
+  "CLUBS":                { "office": "Student Affairs / Club Coordinator", "location": "TODO", "email": "TODO" },
+  "PLACEMENTS":           { "office": "CLIP", "location": "B block ground floor", "email": "asjawanda@thapar.edu" },
+  "FACULTY":              { "office": "Respective Department Office", "location": "TODO", "email": "TODO" },
+  "CAMPUS":               { "office": "Dean of student affairs", "location": "DOSA OFFICE", "email": "dosa.office@thapar.edu" },
+  "GENERAL":              { "office": "Student Help Desk", "location": "TODO", "email": "queries_studentaffairs@thapar.edu" }
+}

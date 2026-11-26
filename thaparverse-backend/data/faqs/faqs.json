@@ -1,0 +1,57 @@
+[
+  {
+    "id": "faq-elective-change",
+    "question": "How do I change my elective after registering?",
+    "answer": "Fill form provided by department head if you fail to fill the form within the given deadline either approach the department head or you are stuck with that elective.",
+    "source": "Academic Regulations 2024, Section X.Y",
+    "source_url": "",
+    "department": "Academic Section",
+    "verified": true,
+    "verified_on": "",
+    "valid_until": ""
+  },
+  {
+    "id": "faq-attendance-minimum",
+    "question": "What is the minimum attendance requirement and what happens if I fall below it?",
+    "answer": "75 % is the minimum attendance requirement and if you fall below it you get detained in that particular course, although some faculties have lower percentage requirements",
+    "source": "",
+    "source_url": "",
+    "department": "Academic Section",
+    "verified": true,
+    "verified_on": "",
+    "valid_until": ""
+  },
+  {
+    "id": "faq-leave-application",
+    "question": "How do I apply for leave, and who approves it?",
+    "answer": "You apply for leaves by mailing doaa office and ccing your faculty with valid medical proof it is Doaa's decision to approve it.",
+    "source": "",
+    "source_url": "",
+    "department": "Dean of Academic Affairs",
+    "verified": true,
+    "verified_on": "",
+    "valid_until": ""
+  },
+  {
+    "id": "faq-bonafide-certificate",
+    "question": "How do I get a bonafide certificate?",
+    "answer": "Go to admin block and ask staff there",
+    "source": "",
+    "source_url": "",
+    "department": "Academic Section",
+    "verified": true,
+    "verified_on": "",
+    "valid_until": ""
+  },
+  {
+    "id": "faq-re-evaluation",
+    "question": "What is the procedure for re-evaluation of an answer sheet?",
+    "answer": "Visit at the time given by faculty to see answer sheet there itself you can ask for re-evaluation.",
+    "source": "",
+    "source_url": "",
+    "department": "Examination Section",
+    "verified": true,
+    "verified_on": "",
+    "valid_until": ""
+  }
+]

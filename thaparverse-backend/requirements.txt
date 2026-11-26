@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sentence-transformers==3.1.1
+chromadb==0.5.5
+python-dotenv==1.0.1
+google-generativeai==0.8.3
+
+# --- document ingestion + hybrid retrieval ---------------------------------
+# All four ship pre-built Windows wheels, so none of them need the C++ build
+# tools that chroma-hnswlib did.
+PyMuPDF>=1.28.2,<2.0  # PDF text extraction (imported as `pymupdf`)
+python-docx==1.1.2    # .docx extraction
+rank-bm25==0.2.2      # keyword ranking, pure Python
+beautifulsoup4==4.12.3  # saved web pages / scraped notices
