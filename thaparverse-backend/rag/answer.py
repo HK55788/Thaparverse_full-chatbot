@@ -31,20 +31,23 @@ import re
 import time
 
 # Per-attempt and whole-chain time limits, in seconds.
-PER_CALL_TIMEOUT_S = 15
-TOTAL_BUDGET_S = 30
+PER_CALL_TIMEOUT_S = 10
+TOTAL_BUDGET_S = 35
 
 # Gemini retires model names often (see CLAUDE.md, Known issue #1). Rather
 # than hardcoding one name and getting a 404 every few weeks, we try a list
 # in order and remember the first that works for the rest of the process.
 # When ALL of these die, run `python list_models.py` and add the new name here.
-# Keep this list conservative: prefer stable flash models that are explicitly
-# returned by `python list_models.py`, rather than preview/experimental models.
-# Order matters: the first successful model is cached for the process.
+# Prefer fast, low-latency flash-lite / flash models first so responses stay
+# under the 3s target and avoid overloaded preview models.
 MODEL_CANDIDATES = [
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
-    "gemini-3-flash-preview",
+    "gemini-flash-lite-latest",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
     "gemini-flash-latest",
 ]
 
@@ -252,12 +255,12 @@ def _call_gemini(prompt: str) -> tuple[str, str | None]:
             return response.text, name
         except Exception as exc:  # noqa: BLE001 - we want to try the next name
             last_error = exc
+            if _working_model == name:
+                # Drop a failing cached model (429, 503 high demand, 404, or
+                # timeout) so later requests don't keep paying its failure first.
+                _working_model = None
             if _is_rate_limit(exc):
                 rate_limited = True
-                # This model's quota is spent; don't keep it as the cached
-                # default or every later request pays the same failure first.
-                if _working_model == name:
-                    _working_model = None
             if not _should_try_next_model(exc):
                 break
 
